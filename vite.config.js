@@ -8,5 +8,5 @@ export default defineConfig({
     react(),
     babel({ presets: [reactCompilerPreset()] })
   ],
-  base: '/https://github.com/binita5482/Tic-Tac-Toe/'
+  base: '/Tic-Tac-Toe/',
 })

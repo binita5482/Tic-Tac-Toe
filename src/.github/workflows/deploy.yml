@@ -29,7 +29,7 @@
     - run: npm run build
 
     - uses: 
-       actions/upload-pages-artifact@v3
+       actions/upload-pages-artifact@v4
       with:
        path: dist
 
